@@ -1,0 +1,58 @@
+{
+  "settings": {
+    "n_seeds": 3,
+    "alpha": 0.5,
+    "test_questions": 700
+  },
+  "top2": {
+    "TF-IDF": {
+      "all": 0.2357,
+      "bridge": 0.2096,
+      "comparison": 0.3644
+    },
+    "Graph RAG, no edges": {
+      "all": 0.3371,
+      "bridge": 0.2354,
+      "comparison": 0.839
+    },
+    "Graph RAG": {
+      "all": 0.3957,
+      "bridge": 0.3488,
+      "comparison": 0.6271
+    }
+  },
+  "top5": {
+    "TF-IDF": {
+      "all": 0.48,
+      "bridge": 0.4244,
+      "comparison": 0.7542
+    },
+    "Graph RAG, no edges": {
+      "all": 0.5371,
+      "bridge": 0.4467,
+      "comparison": 0.9831
+    },
+    "Graph RAG": {
+      "all": 0.7457,
+      "bridge": 0.7113,
+      "comparison": 0.9153
+    }
+  },
+  "top10": {
+    "TF-IDF": {
+      "all": 0.72,
+      "bridge": 0.6701,
+      "comparison": 0.9661
+    },
+    "Graph RAG, no edges": {
+      "all": 0.7057,
+      "bridge": 0.6478,
+      "comparison": 0.9915
+    },
+    "Graph RAG": {
+      "all": 0.8857,
+      "bridge": 0.8643,
+      "comparison": 0.9915
+    }
+  }
+}
